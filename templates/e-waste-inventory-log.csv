@@ -1,0 +1,6 @@
+inventory_id,date_identified,asset_or_unit_id,description,battery_type,approx_weight_lb,condition,location_code,storage_location,identified_by_role,disposal_batch_id,status,notes
+INV-EX-001,2026-09-18,EXAMPLE-UPS-001,EXAMPLE DATA: spent UPS battery from a server-room power unit,UPS / sealed power unit,4.4,spent,Site A,IT staging,IT Technician,BATCH-EX-01,transferred_to_maintenance,EXAMPLE DATA only — fictional row
+INV-EX-002,2026-09-18,EXAMPLE-UPS-002,EXAMPLE DATA: spent UPS battery from a server-room power unit,UPS / sealed power unit,4.4,spent,Site A,IT staging,IT Technician,BATCH-EX-01,transferred_to_maintenance,EXAMPLE DATA only — fictional row
+INV-EX-003,2026-09-22,EXAMPLE-LI-001,EXAMPLE DATA: lithium battery found swollen during intake,Lithium,4.4,swollen / damaged,Site A,isolated damaged-battery hold,IT Technician,BATCH-EX-01,transferred_to_maintenance,EXAMPLE DATA only — Safety notified; isolated before storage
+INV-EX-004,2026-10-03,EXAMPLE-UPS-003,EXAMPLE DATA: spent power unit awaiting next disposal day,UPS / sealed power unit,4.4,spent,Site B,IT staging,IT Technician,,pending_disposal,EXAMPLE DATA only — fictional row
+INV-EX-005,2026-10-11,EXAMPLE-LI-002,EXAMPLE DATA: lithium battery removed from service; no visible damage,Lithium,4.4,spent,Site B,IT staging,IT Technician,,pending_disposal,EXAMPLE DATA only — fictional row
